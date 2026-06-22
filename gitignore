@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Debug/dev files
+diagnose_order_agent.py
+diagnose_output.txt
+test_tool.py
+
+# OS
+.DS_Store
+Thumbs.db
